@@ -24,7 +24,7 @@ Enigma adapte et enrichit les textures de SummerFields pour créer une expérien
 
 ---
 
-## 🎨 Différence avec le SummerFields
+## ↔️ Différence avec le SummerFields
 
 ||SummerFields|Enigma|
 |-|-|-|
