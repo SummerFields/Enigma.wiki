@@ -24,7 +24,13 @@ Enigma adapte et enrichit les textures de SummerFields pour créer une expérien
 
 ---
 
-## ↔️ Différence avec le SummerFields
+## 🗺️ Map des modifications
+
+Voici un monde présentant toutes les modifications apportées par **Enigma**  
+(*test des mods non inclus*).
+
+[Enigma Map](https://github.com/user-attachments/files/23031320/toolRP_enigma.zip)
+
 
 ||SummerFields|Enigma|
 |-|-|-|
